@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Tiyan Gandhi Manara | Virtual Assistant for data entry, cleaning &amp; lead research</title><meta name="description" content="Virtual Assistant in Indonesia: data entry, data cleaning, admin support and web research lead lists, with every change documented."></head><body>
+<header class="top"><div class="w"><a class="logo" href="index.html"><i>TG</i>Tiyan Gandhi Manara</a><a class="l" href="index.html" aria-current=page>Home</a><a class="l" href="portfolio.html" >Portfolio</a><a class="l" href="cv.html" >CV</a><a class="btn a" style="padding:8px 18px" href="contact.html">Hire me</a></div></header>
+<main>
+<section class="hero dark"><div class="w">
+<div><h1>Messy data in. Clean, documented data out.</h1>
+<p class="lead">I’m Tiyan, a Virtual Assistant with 13+ years in administration, procurement and credit analysis. I clean spreadsheets, build admin systems, and research leads. Every change is logged and unclear items are flagged, never guessed.</p>
+<a class="btn a" href="portfolio.html">See my work</a><a class="btn o" href="contact.html">Start a project</a></div>
+<div class="ledger" id="ledger" aria-label="Example of data cleaning">
+<div class="scroll"><table><thead><tr><th>Name</th><th>Phone</th><th>Date</th><th>Status</th></tr></thead><tbody>
+<tr><td class="x" data-r="  john SMITH " data-c="John Smith"></td><td class="x" data-r="(212)555-0148 x3" data-c="+1 212-555-0148 | ext 3"></td><td class="x" data-r="3/5/26" data-c="03/05/2026"></td><td class="x" data-r="paid " data-c="Paid"></td></tr>
+<tr><td class="x" data-r="Ana  Lopez" data-c="Ana Lopez"></td><td class="x" data-r="212.555.0191" data-c="+1 212-555-0191"></td><td class="x" data-r="2026-03-07" data-c="03/07/2026"></td><td class="x" data-r="PENDING" data-c="Pending"></td></tr>
+<tr><td class="x" data-r="Ana Lopez" data-c="Duplicate removed"></td><td class="x" data-r="212.555.0191" data-c="Duplicate removed"></td><td class="x" data-r="2026-03-07" data-c="Duplicate removed"></td><td class="x" data-r="PENDING" data-c="Duplicate removed"></td></tr>
+<tr><td class="x" data-r="mike@@acme.co" data-c="mike@@acme.co"></td><td class="x" data-r="n/a" data-c="Flagged for client"></td><td class="x" data-r="Mar 9" data-c="03/09/2026"></td><td class="x" data-r="paid" data-c="Paid"></td></tr>
+</tbody></table></div>
+<div class="bar"><span id="note" aria-live="polite">Raw: merged from 3 sources</span><button id="go" aria-pressed="false">Clean it</button></div></div>
+</div></section>
+
+<section><div class="w"><h2>What I take off your plate</h2><p class="lead" style="margin-bottom:28px">Three kinds of work, each delivered with a record of what was done.</p>
+<div class="rows">
+<a href="portfolio.html#data"><div><h3>Data entry &amp; cleaning</h3></div><p>Standardize formats, remove duplicates, and hand back a change log plus a list of questions for you.</p><span>See examples</span></a>
+<a href="portfolio.html#admin"><div><h3>Admin support &amp; spreadsheet systems</h3></div><p>Stock, PO, invoice and payment records, weekly and monthly reports, and automated Excel or Sheets workflows.</p><span>See examples</span></a>
+<a href="portfolio.html#research"><div><h3>Web search &amp; lead lists</h3></div><p>Companies and decision-makers from public sources, with source links and a verification status per row.</p><span>See examples</span></a>
+</div></div></section>
+
+<section class="dark"><div class="w"><h2>Results from my portfolio projects</h2><p class="lead" style="margin-bottom:36px">Small numbers, all traceable to a log or a source.</p>
+<div class="nums"><div><b>100 → 95</b><span>records cleaned, 5 fictional cities excluded</span></div><div><b>62</b><span>city values researched with source URLs</span></div><div><b>34 / 50</b><span>company domains verified active</span></div><div><b>12</b><span>unclear items flagged instead of guessed</span></div></div></div></section>
+
+<section><div class="w"><h2>Featured work</h2>
+<div class="feat">
+<a class="card" href="portfolio.html#order"><span class="tag">Data cleaning</span><h3>Order data cleaning</h3><p>Three sources merged into one import-ready sheet with a full change log.</p></a>
+<a class="card" href="portfolio.html#inventory"><span class="tag">Admin support</span><h3>Inventory &amp; sales system</h3><p>An Excel system from purchase order to daily profit and loss, used daily in a real venture.</p></a>
+<a class="card" href="portfolio.html#leads"><span class="tag">Research</span><h3>B2B lead list</h3><p>Importers and distributors in Indonesia’s meat industry, with email-check status.</p></a>
+</div></div></section>
+
+<section class="dark" style="text-align:center"><div class="w"><h2>Have a spreadsheet that needs fixing?</h2><p class="lead" style="margin:0 auto 28px">Send me a sample and what you need it to look like. I’ll reply with how I’d handle it.</p><a class="btn a" href="contact.html">Send a brief</a></div></section>
+</main>
+<footer><div class="w"><span>Tiyan Gandhi Manara · Virtual Assistant · Admin Support &amp; Web Search</span><span><a href="mailto:tiyangandhi.bisnis@gmail.com">tiyangandhi.bisnis@gmail.com</a></span></div></footer>
+<script>
+(function(){var l=document.getElementById('ledger'),b=document.getElementById('go'),n=document.getElementById('note'),cells=l.querySelectorAll('td.x'),flag=false;
+function show(c){cells.forEach(function(t){var v=c?t.dataset.c:t.dataset.r;t.textContent=v;t.classList.toggle('f',c&&v==='Flagged for client')});
+l.classList.toggle('clean',c);b.textContent=c?'Show raw data':'Clean it';b.setAttribute('aria-pressed',c);
+n.textContent=c?'Clean: 9 changes logged, 1 duplicate removed, 1 item flagged for the client':'Raw: merged from 3 sources'}
+show(false);b.onclick=function(){flag=!flag;show(flag)};
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setTimeout(function(){if(!flag){flag=true;show(true)}},1400)})();
+</script></body></html>
